@@ -1,0 +1,28 @@
+# Output directories
+SentinelXS-*/
+report-*/
+raw/
+
+# Report files
+report.html
+report.json
+report.txt
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Test outputs
+/tmp/
+test-*/
